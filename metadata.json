@@ -1,0 +1,6 @@
+{
+  "name": "Sun Blaster",
+  "description": "Sun Blaster Puzzle block game UI showcase featuring home menu, gem puzzle board, and settings modal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
